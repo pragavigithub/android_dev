@@ -15,7 +15,7 @@ public class LoginActivity extends AppCompatActivity {
     EditText etUsername, etPassword;
     Button btnLogin;
     TextView tvResult;
-    String API_URL = "http://localhost/login.php"; // Replace with your server URL
+    String API_URL = "http://10.0.2.2/login.php"; // For Android emulator, or use your actual server IP
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
